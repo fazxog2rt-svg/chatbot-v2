@@ -62,7 +62,7 @@ async function send(text){
     const res = await fetch("https://openrouter.ai/api/v1/chat/completions", {
       method: "POST",
       headers: {
-        "Authorization": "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",
+        "Authorization": "Bearer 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",
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
